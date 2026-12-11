@@ -1,0 +1,1 @@
+Scripts da dissertação de mestrado de Marília Gabriela da Silva Ferreira (PPGCP-UFPR, 2026), ORCID 0000-0002-1756-2881. Incluem imputação múltipla, construção do Índice de Avaliação da Democracia (IAD) e modelos de moderação sobre violência criminal e legitimidade democrática.
